@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I am Washim Shaikh
 # 💫 About Me:
 I'm currently working on Airbnb | frontend | backend | Databases |<br>I'm currently learning DSA <br>Ask me about anything regarding | MERN stack <br>How reach me  washimshaikh740@gmail.com<br><br><br>
 
